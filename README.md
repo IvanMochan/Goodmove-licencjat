@@ -41,28 +41,29 @@ A web-based chess analysis tool that lets you upload a PGN file, replay the game
 
 1. Backend
 
-    Make sure Stockfish is installed and accessible.
+    Make sure Stockfish and Node.js are installed and accessible.
     (https://stockfishchess.org/download/)
+    (https://nodejs.org/en/download)
     
     Powershell:
 
-        'pip install fastapi'
+        pip install fastapi
 
-        'pip install uvicorn'
+        pip install uvicorn
 
-        'pip install python-chess'
+        pip install python-chess
 
-        '$env:STOCKFISH_PATH="C:\path-to-stockfish\stockfish-windows-x86-64-avx2.exe"'
+        $env:STOCKFISH_PATH="C:\(path to stockfish)\stockfish-windows-x86-64-avx2.exe"
 
-        'uvicorn main:app --reload'
+        uvicorn main:app --reload
 
 2. Frontend
 
     Bash:
 
-        'npm install'
+        npm install
 
-        'npm start'
+        npm start
 
 
 ## 📂 Workflow
