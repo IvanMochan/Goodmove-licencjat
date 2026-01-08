@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/IvanMochan/goodmove/static/css/main.c17d53ee.css",
+    "main.js": "/IvanMochan/goodmove/static/js/main.508c7aaf.js",
+    "static/js/453.3acbbc8c.chunk.js": "/IvanMochan/goodmove/static/js/453.3acbbc8c.chunk.js",
+    "index.html": "/IvanMochan/goodmove/index.html",
+    "main.c17d53ee.css.map": "/IvanMochan/goodmove/static/css/main.c17d53ee.css.map",
+    "main.508c7aaf.js.map": "/IvanMochan/goodmove/static/js/main.508c7aaf.js.map",
+    "453.3acbbc8c.chunk.js.map": "/IvanMochan/goodmove/static/js/453.3acbbc8c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c17d53ee.css",
+    "static/js/main.508c7aaf.js"
+  ]
+}
