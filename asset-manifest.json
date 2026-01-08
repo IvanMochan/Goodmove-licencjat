@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/IvanMochan/Goodmove-licencjat/static/css/main.c17d53ee.css",
-    "main.js": "/IvanMochan/Goodmove-licencjat/static/js/main.db5a63c0.js",
-    "static/js/453.3acbbc8c.chunk.js": "/IvanMochan/Goodmove-licencjat/static/js/453.3acbbc8c.chunk.js",
-    "index.html": "/IvanMochan/Goodmove-licencjat/index.html",
-    "main.c17d53ee.css.map": "/IvanMochan/Goodmove-licencjat/static/css/main.c17d53ee.css.map",
-    "main.db5a63c0.js.map": "/IvanMochan/Goodmove-licencjat/static/js/main.db5a63c0.js.map",
-    "453.3acbbc8c.chunk.js.map": "/IvanMochan/Goodmove-licencjat/static/js/453.3acbbc8c.chunk.js.map"
+    "main.css": "/Goodmove-licencjat/static/css/main.c17d53ee.css",
+    "main.js": "/Goodmove-licencjat/static/js/main.c0badd35.js",
+    "static/js/453.3acbbc8c.chunk.js": "/Goodmove-licencjat/static/js/453.3acbbc8c.chunk.js",
+    "index.html": "/Goodmove-licencjat/index.html",
+    "main.c17d53ee.css.map": "/Goodmove-licencjat/static/css/main.c17d53ee.css.map",
+    "main.c0badd35.js.map": "/Goodmove-licencjat/static/js/main.c0badd35.js.map",
+    "453.3acbbc8c.chunk.js.map": "/Goodmove-licencjat/static/js/453.3acbbc8c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.c17d53ee.css",
-    "static/js/main.db5a63c0.js"
+    "static/js/main.c0badd35.js"
   ]
 }
